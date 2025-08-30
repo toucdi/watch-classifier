@@ -58,219 +58,196 @@ pip install -r requirements.txt
 python demo.py quick
 ```
 
-#### Workflow per Contributi
+#### Contribution Workflow
 
-1. **Crea un branch** per la tua feature:
+1. **Create a branch** for your feature:
    ```bash
-   git checkout -b feature/nome-della-feature
+   git checkout -b feature/feature-name
    ```
 
-2. **Sviluppa** la funzionalità:
-   - Scrivi codice pulito e ben documentato
-   - Aggiungi test se necessario
-   - Segui le convenzioni di naming
+2. **Develop** the functionality:
+   - Write clean and well-documented code
+   - Add tests if necessary
+   - Follow naming conventions
 
-3. **Testa** le modifiche:
+3. **Test** your changes:
    ```bash
-   # Test basic
+   # Basic test
    python demo.py
    
-   # Test classificazione
+   # Classification test
    python classify_image.py sample_images/test_watch.jpg
    
-   # Se hai modificato il training
+   # If you modified training
    python train_watch_classifier.py
    ```
 
-4. **Commit** le modifiche:
+4. **Commit** your changes:
    ```bash
    git add .
-   git commit -m "feat: descrizione della feature"
+   git commit -m "feat: description of the feature"
    ```
 
-5. **Push** del branch:
+5. **Push** the branch:
    ```bash
-   git push origin feature/nome-della-feature
+   git push origin feature/feature-name
    ```
 
-6. **Crea una Pull Request** su GitHub
+6. **Create a Pull Request** on GitHub
 
-## 📝 Convenzioni di Codice
+## 📝 Code Conventions
 
 ### 🐍 Python Style
 
-- **PEP 8** per lo stile del codice
-- **Docstrings** per tutte le funzioni pubbliche
-- **Type hints** dove possibile
-- **Nomi descrittivi** per variabili e funzioni
+- **PEP 8** for code style
+- **Docstrings** for all public functions
+- **Type hints** where possible
+- **Descriptive names** for variables and functions
 
 ```python
 def preprocess_image(image_path: str) -> tuple[np.ndarray, bool]:
     """
-    Preprocessa un'immagine per la classificazione.
+    Preprocess an image for classification.
     
     Args:
-        image_path: Percorso dell'immagine da preprocessare
+        image_path: Path to the image to preprocess
         
     Returns:
         tuple: (processed_image, success_flag)
     """
-    # Implementazione...
+    # Implementation...
 ```
-
-### 📁 Struttura File
-
-- **Scripts principali** nella root del progetto
-- **Utilities** in una cartella `utils/` se necessario
-- **Test** in una cartella `tests/`
-- **Documentazione** aggiornata
 
 ### 💾 Commit Messages
 
-Usa il formato [Conventional Commits](https://www.conventionalcommits.org/):
+Use [Conventional Commits](https://www.conventionalcommits.org/) format:
 
-- `feat:` nuova funzionalità
-- `fix:` correzione bug
-- `docs:` aggiornamenti documentazione
-- `style:` modifiche di stile (non funzionali)
-- `refactor:` refactoring del codice
-- `test:` aggiunta o modifica test
-- `chore:` task di manutenzione
+- `feat:` new feature
+- `fix:` bug fix
+- `docs:` documentation updates
+- `style:` style changes (non-functional)
+- `refactor:` code refactoring
+- `test:` add or modify tests
+- `chore:` maintenance tasks
 
-Esempi:
+Examples:
 ```
 feat: add TensorFlow Lite conversion script
 fix: resolve memory leak in image preprocessing
 docs: update README with new installation steps
 ```
 
-## 🎯 Aree di Contributo
+## 🎯 Contribution Areas
 
 ### 🚀 Performance
 
-- Ottimizzazioni del modello
-- Algoritmi di preprocessing più veloci
-- Riduzione memoria utilizzata
-- Parallelizzazione
+- Model optimizations
+- Faster preprocessing algorithms
+- Memory usage reduction
+- Parallelization
 
-### 📊 Funzionalità
+### 📊 Features
 
-- Nuove architetture di modelli
-- Supporto per nuovi formati immagine
+- New model architectures
+- Support for new image formats
 - Batch processing
 - Web interface
 - API REST
 
 ### 📱 Mobile/Edge
 
-- Ottimizzazioni per dispositivi mobili
-- Supporto per altri framework (CoreML, ONNX)
-- Quantization avanzata
+- Mobile device optimizations
+- Support for other frameworks (CoreML, ONNX)
+- Advanced quantization
 - Edge computing
 
 ### 🔧 Developer Experience
 
-- Migliori script di setup
-- Container Docker
+- Better setup scripts
+- Docker containers
 - CI/CD pipeline
 - Automated testing
 
-### 📚 Documentazione
+### 📚 Documentation
 
-- Tutorial aggiuntivi
-- Esempi d'uso
-- Video guide
-- Traduzioni
+- Additional tutorials
+- Usage examples
+- Video guides
+- Translations
 
 ## 🧪 Testing
 
-### Test Manuali
+### Manual Testing
 
-Prima di inviare una PR, testa:
+Before submitting a PR, test:
 
 ```bash
-# Demo completo
+# Complete demo
 python demo.py
 
 # Benchmark
 python demo.py benchmark
 
-# Classificazione singola
+# Single classification
 python classify_image.py sample_images/test_watch.jpg
 
-# Training (se hai modificato il training)
+# Training (if you modified training)
 python train_watch_classifier.py
 ```
 
-### Test Automatici
+## 📋 Pull Request Checklist
 
-Se aggiungi test automatici:
+Before submitting a PR, ensure:
 
-```bash
-# Struttura test
-tests/
-├── test_preprocessing.py
-├── test_models.py
-└── test_utils.py
+- [ ] Code follows style conventions
+- [ ] All functions have docstrings
+- [ ] Existing tests pass
+- [ ] You have manually tested changes
+- [ ] Documentation is updated
+- [ ] Commit message follows conventions
+- [ ] PR has a clear description
 
-# Esecuzione
-python -m pytest tests/
-```
+## 🎉 Recognition
 
-## 📋 Checklist per Pull Request
+Contributors will be recognized in:
 
-Prima di inviare una PR, assicurati che:
+- README.md in the Contributors section
+- Release notes for significant contributions
+- Issue/PR mentions for acknowledgments
 
-- [ ] Il codice segue le convenzioni di stile
-- [ ] Tutte le funzioni hanno docstring
-- [ ] I test esistenti passano
-- [ ] Hai testato manualmente le modifiche
-- [ ] La documentazione è aggiornata
-- [ ] Il commit message segue le convenzioni
-- [ ] La PR ha una descrizione chiara
+## 📞 Questions?
 
-## 🎉 Riconoscimenti
-
-I contributori saranno riconosciuti in:
-
-- README.md nella sezione Contributors
-- Release notes per contributi significativi
-- Issue/PR mentions per ringraziamenti
-
-## 📞 Hai Domande?
-
-- 💬 **Issues**: [GitHub Issues](https://github.com/tuousername/watch-classifier/issues)
-- 📧 **Email**: tua.email@example.com
-- 🐙 **Discussioni**: [GitHub Discussions](https://github.com/tuousername/watch-classifier/discussions)
+- 💬 **Issues**: [GitHub Issues](https://github.com/toucdi/watch-classifier/issues)
+- 🐙 **Discussions**: [GitHub Discussions](https://github.com/toucdi/watch-classifier/discussions)
 
 ## 📄 Code of Conduct
 
-### I Nostri Valori
+### Our Values
 
-- **Rispetto**: Tratta tutti con cortesia e rispetto
-- **Inclusività**: Benvenuti contributori di ogni background
-- **Collaborazione**: Lavoriamo insieme verso obiettivi comuni
-- **Apprendimento**: Condividiamo conoscenza e impariamo insieme
+- **Respect**: Treat everyone with courtesy and respect
+- **Inclusivity**: Welcome contributors from all backgrounds
+- **Collaboration**: Work together toward common goals
+- **Learning**: Share knowledge and learn together
 
-### Comportamenti Inaccettabili
+### Unacceptable Behavior
 
-- Linguaggio offensivo o discriminatorio
-- Attacchi personali o trolling
-- Spam o contenuti inappropriati
-- Violazione della privacy altrui
+- Offensive or discriminatory language
+- Personal attacks or trolling
+- Spam or inappropriate content
+- Privacy violations
 
 ### Enforcement
 
-Comportamenti inaccettabili possono risultare in:
+Unacceptable behavior may result in:
 
-1. Warning formale
-2. Blocco temporaneo
-3. Ban permanente
+1. Formal warning
+2. Temporary ban
+3. Permanent ban
 
-Per segnalazioni: tua.email@example.com
+For reports: open an issue or discussion.
 
 ---
 
-**Grazie per contribuire al Watch Classifier! 🙏**
+**Thank you for contributing to Watch Classifier! 🙏**
 
-Ogni contributo, grande o piccolo, è prezioso per migliorare il progetto. ⭐
+Every contribution, big or small, is valuable for improving the project. ⭐

@@ -1,87 +1,87 @@
 # 🕐 Watch Classifier
 
-> Un classificatore di immagini ad alte prestazioni per riconoscere orologi utilizzando Deep Learning e TensorFlow
+> A high-performance image classifier for watch recognition using Deep Learning and TensorFlow
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![TensorFlow 2.10+](https://img.shields.io/badge/TensorFlow-2.10+-orange.svg)](https://tensorflow.org)
 
-## 🎯 Caratteristiche
+## 🎯 Features
 
-- **🚀 Alta Performance**: Accuracy del ~93-100% su dataset di test
-- **⚡ Velocità Estrema**: Inferenza in soli 8ms con TensorFlow Lite
-- **📱 Mobile-Ready**: Modello ottimizzato da 18.5MB (91.7% più piccolo)
-- **🔧 Facile da Usare**: Scripts pronti per training e inferenza
-- **📊 Monitoraggio Completo**: Grafici di training e metriche dettagliate
+- **🚀 High Performance**: ~93-100% accuracy on test dataset
+- **⚡ Lightning Fast**: 8ms inference with TensorFlow Lite
+- **📱 Mobile-Ready**: Optimized 18.5MB model (91.7% smaller)
+- **🔧 Easy to Use**: Ready-to-use scripts for training and inference
+- **📊 Complete Monitoring**: Training plots and detailed metrics
 
-## 📊 Risultati del Modello
+## 📊 Model Performance
 
-| Metrica | Modello Originale | TensorFlow Lite | Miglioramento |
-|---------|-------------------|------------------|---------------|
-| **Dimensioni** | 232.1 MB | 18.5 MB | 🎯 **91.7% più piccolo** |
-| **Velocità** | ~172ms | ~8.3ms | 🚀 **15x più veloce** |
-| **Accuracy** | ~93-100% | 93.3% | ✅ **Identica** |
-| **Confidenza** | ~97% | 97.3% | ✅ **Identica** |
+| Metric | Original Model | TensorFlow Lite | Improvement |
+|--------|----------------|-----------------|-------------|
+| **Size** | 232.1 MB | 18.5 MB | 🎯 **91.7% smaller** |
+| **Speed** | ~172ms | ~8.3ms | 🚀 **15x faster** |
+| **Accuracy** | ~93-100% | 93.3% | ✅ **Identical** |
+| **Confidence** | ~97% | 97.3% | ✅ **Identical** |
 
 ## 🚀 Quick Start
 
-### 1. Installazione
+### 1. Installation
 
 ```bash
-# Clona il repository
-git clone https://github.com/tuousername/watch-classifier.git
+# Clone the repository
+git clone https://github.com/toucdi/watch-classifier.git
 cd watch-classifier
 
-# Installa le dipendenze
+# Install dependencies
 pip install -r requirements.txt
 ```
 
-### 2. Test Immediato (con modello pre-addestrato)
+### 2. Instant Testing (with pre-trained model)
 
 ```bash
-# Test con modello TensorFlow Lite ottimizzato
+# Test with optimized TensorFlow Lite model
 python classify_image.py sample_images/test_watch.jpg
 
-# Test multiplo
+# Multiple image test
 python classify_image.py sample_images/*.jpg
 ```
 
-### 3. Training Personalizzato
+### 3. Custom Training
 
 ```bash
-# Organizza il tuo dataset in:
-# dataset/train/watch/ e dataset/train/no_watch/
-# dataset/test/watch/ e dataset/test/no_watch/
+# Organize your dataset in:
+# dataset/train/watch/ and dataset/train/no_watch/
+# dataset/test/watch/ and dataset/test/no_watch/
 
-# Avvia il training
+# Start training
 python train_watch_classifier.py
 ```
 
-## 📁 Struttura del Progetto
+## 📁 Project Structure
 
 ```
 watch-classifier/
-├── 📄 README.md                    # Documentazione principale
-├── 📄 requirements.txt             # Dipendenze Python
-├── 📄 LICENSE                      # Licenza MIT
-├── 📄 .gitignore                   # File Git ignore
+├── 📄 README.md                    # Main documentation
+├── 📄 requirements.txt             # Python dependencies
+├── 📄 LICENSE                      # MIT License
+├── 📄 .gitignore                   # Git ignore file
 │
-├── 🐍 train_watch_classifier.py    # Script per training
-├── 🐍 classify_image.py            # Script per classificazione
+├── 🐍 train_watch_classifier.py    # Training script
+├── 🐍 classify_image.py            # Classification script
 │
-├── 📁 model/                       # Modelli addestrati
-│   ├── 🤖 watch_classifier.h5      # Modello Keras (232MB)
-│   └── 📱 watch_classifier.tflite  # Modello TFLite (18.5MB)
+├── 📁 model/                       # Trained models
+│   ├── 🤖 watch_classifier.h5      # Keras model (232MB)
+│   └── 📱 watch_classifier.tflite  # TFLite model (18.5MB)
 │
-├── 📁 dataset/                     # Dataset per training
+├── 📁 dataset/                     # Training dataset
 │   ├── 📁 train/
-│   │   ├── 📁 watch/               # Immagini di orologi (training)
-│   │   └── 📁 no_watch/            # Immagini senza orologi (training)
+│   │   ├── 📁 watch/               # Watch images (training)
+│   │   └── 📁 no_watch/            # No-watch images (training)
 │   └── 📁 test/
-│       ├── 📁 watch/               # Immagini di orologi (test)
-│       └── 📁 no_watch/            # Immagini senza orologi (test)
+│       ├── 📁 watch/               # Watch images (testing)
+│       └── 📁 no_watch/            # No-watch images (testing)
 │
-└── 📁 sample_images/               # Immagini demo per test
+└── 📁 sample_images/               # Demo images for testing
     ├── 🖼️ test_watch.jpg
     ├── 🖼️ test_watch2.jpg
     ├── 🖼️ test_no_watch.jpg
@@ -89,139 +89,138 @@ watch-classifier/
     └── 🖼️ test_no_watch3.jpg
 ```
 
-## 💡 Utilizzo Avanzato
+## 💡 Advanced Usage
 
-### Script di Classificazione
+### Classification Scripts
 
 ```bash
-# Singola immagine
+# Single image
 python classify_image.py path/to/image.jpg
 
-# Multiple immagini
+# Multiple images
 python classify_image.py img1.jpg img2.jpg img3.jpg
 
-# Con modello TensorFlow Lite (più veloce)
+# With TensorFlow Lite model (faster)
 python classify_image.py sample_images/test_watch.jpg
 ```
 
-### Parametri di Training Personalizzati
+### Custom Training Parameters
 
-Modifica `train_watch_classifier.py` per:
-- Cambiare architettura del modello
-- Regolare hyperparametri
-- Modificare data augmentation
-- Aggiungere callbacks personalizzati
+Modify `train_watch_classifier.py` to:
+- Change model architecture
+- Adjust hyperparameters
+- Modify data augmentation
+- Add custom callbacks
 
-## 🔧 Architettura del Modello
+## 🔧 Model Architecture
 
 ```python
-# CNN Ottimizzata per riconoscimento orologi
-- Conv2D (32 filtri) + BatchNorm + MaxPooling + Dropout
-- Conv2D (64 filtri) + BatchNorm + MaxPooling + Dropout  
-- Conv2D (128 filtri) + BatchNorm + MaxPooling + Dropout
-- Conv2D (256 filtri) + BatchNorm + MaxPooling + Dropout
+# CNN Optimized for watch recognition
+- Conv2D (32 filters) + BatchNorm + MaxPooling + Dropout
+- Conv2D (64 filters) + BatchNorm + MaxPooling + Dropout  
+- Conv2D (128 filters) + BatchNorm + MaxPooling + Dropout
+- Conv2D (256 filters) + BatchNorm + MaxPooling + Dropout
 - Flatten + Dense(512) + Dropout + Dense(1, sigmoid)
 
 # Data Augmentation
-- Rotazione casuale
-- Zoom casuale
-- Flip orizzontale
-- Spostamenti casuali
+- Random rotation
+- Random zoom
+- Horizontal flip
+- Random shifts
 ```
 
-## 📈 Monitoraggio Training
+## 📈 Training Monitoring
 
-Il training genera automaticamente:
-- 📊 **Grafici di loss e accuracy** salvati come immagini
-- 🤖 **Model checkpoints** con best weights
-- 📋 **Logs dettagliati** di ogni epoca
-- 🛑 **Early stopping** per evitare overfitting
+Training automatically generates:
+- 📊 **Loss and accuracy plots** saved as images
+- 🤖 **Model checkpoints** with best weights
+- 📋 **Detailed logs** for each epoch
+- 🛑 **Early stopping** to prevent overfitting
 
 ## 🎯 Performance Benchmark
 
-### Test su Dataset Reale
-- **Dataset**: 2055 immagini per classe (training) + 200 per classe (test)
-- **Accuracy Training**: ~100%
-- **Accuracy Test**: ~93-100%
-- **Confidenza Media**: >97%
-- **Falsi Positivi**: <1%
+### Real Dataset Testing
+- **Dataset**: 2055 images per class (training) + 200 per class (testing)
+- **Training Accuracy**: ~100%
+- **Test Accuracy**: ~93-100%
+- **Average Confidence**: >97%
+- **False Positives**: <1%
 
-### Velocità di Inferenza
-- **Hardware**: MacBook con Apple Silicon
-- **Modello .h5**: ~172ms per immagine
-- **Modello .tflite**: ~8ms per immagine (🚀 **15x più veloce**)
+### Inference Speed
+- **Hardware**: MacBook with Apple Silicon
+- **Model .h5**: ~172ms per image
+- **Model .tflite**: ~8ms per image (🚀 **15x faster**)
 
-## 🔬 Ottimizzazioni Disponibili
+## 🔬 Available Optimizations
 
-### TensorFlow Lite (Incluso)
-- ✅ Riduzione dimensioni del 91.7%
-- ✅ Velocità aumentata del 93.5%
-- ✅ Compatibile con mobile e edge devices
+### TensorFlow Lite (Included)
+- ✅ 91.7% size reduction
+- ✅ 93.5% speed increase
+- ✅ Compatible with mobile and edge devices
 
-### Ottimizzazioni Future
-- 🔄 **Transfer Learning** con MobileNetV2
-- ⚡ **Model Pruning** per ulteriore riduzione
-- 🎯 **Quantization** per dispositivi embedded
+### Future Optimizations
+- 🔄 **Transfer Learning** with MobileNetV2
+- ⚡ **Model Pruning** for further reduction
+- 🎯 **Quantization** for embedded devices
 
-## 🤝 Contribuire
+## 🤝 Contributing
 
-Contributi benvenuti! Per favore:
+Contributions welcome! Please:
 
-1. 🍴 Fork del repository
-2. 🔧 Crea un branch per la feature (`git checkout -b feature/AmazingFeature`)
-3. 💾 Commit delle modifiche (`git commit -m 'Add some AmazingFeature'`)
-4. 📤 Push del branch (`git push origin feature/AmazingFeature`)
-5. 🔍 Apri una Pull Request
+1. 🍴 Fork the repository
+2. 🔧 Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. 💾 Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. 📤 Push to the branch (`git push origin feature/AmazingFeature`)
+5. 🔍 Open a Pull Request
 
-### Idee per Contributi
-- 📸 Aggiungere nuove categorie di oggetti
-- 🚀 Ottimizzazioni performance
-- 📱 App mobile demo
+### Contribution Ideas
+- 📸 Add new object categories
+- 🚀 Performance optimizations
+- 📱 Mobile app demo
 - 🌐 Web interface
-- 📊 Metrics e visualizzazioni avanzate
+- 📊 Advanced metrics and visualizations
 
-## 📋 Requisiti
+## 📋 Requirements
 
 - **Python**: 3.8+
 - **TensorFlow**: 2.10+
-- **RAM**: Minimo 8GB per training
-- **Storage**: ~500MB per dataset completo
-- **GPU**: Opzionale ma raccomandato per training
+- **RAM**: Minimum 8GB for training
+- **Storage**: ~500MB for complete dataset
+- **GPU**: Optional but recommended for training
 
 ## 🐛 Troubleshooting
 
-### Errori Comuni
+### Common Issues
 
-**ImportError con tensorflow:**
+**ImportError with tensorflow:**
 ```bash
 pip install --upgrade tensorflow
 ```
 
-**Errori di memoria durante training:**
-- Riduci `batch_size` in `train_watch_classifier.py`
-- Chiudi altre applicazioni pesanti
+**Memory errors during training:**
+- Reduce `batch_size` in `train_watch_classifier.py`
+- Close other heavy applications
 
-**Problemi con opencv-python su Apple Silicon:**
+**opencv-python issues on Apple Silicon:**
 ```bash
 pip install --upgrade --force-reinstall opencv-python
 ```
 
-## 📄 Licenza
+## 📄 License
 
-Questo progetto è rilasciato sotto licenza MIT. Vedi il file [LICENSE](LICENSE) per i dettagli.
+This project is released under MIT License. See the [LICENSE](LICENSE) file for details.
 
-## 🌟 Riconoscimenti
+## 🌟 Acknowledgments
 
-- **TensorFlow Team** per l'eccellente framework
-- **Keras Community** per la facilità d'uso
-- **Open Source Community** per l'ispirazione
+- **TensorFlow Team** for the excellent framework
+- **Keras Community** for ease of use
+- **Open Source Community** for inspiration
 
-## 📞 Contatti
+## 📞 Contact
 
-- 🐙 **GitHub**: [tuousername](https://github.com/tuousername)
-- 📧 **Email**: tua.email@example.com
-- 💬 **Issues**: [GitHub Issues](https://github.com/tuousername/watch-classifier/issues)
+- 🐙 **GitHub**: [toucdi](https://github.com/toucdi)
+- 💬 **Issues**: [GitHub Issues](https://github.com/toucdi/watch-classifier/issues)
 
 ---
 
-⭐ **Se questo progetto ti è utile, lascia una stella!** ⭐
+⭐ **If this project is useful to you, please leave a star!** ⭐

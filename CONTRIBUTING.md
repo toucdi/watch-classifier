@@ -1,60 +1,60 @@
-# 🤝 Contribuire al Watch Classifier
+# 🤝 Contributing to Watch Classifier
 
-Grazie per il tuo interesse nel contribuire al progetto Watch Classifier! I contributi sono benvenuti e apprezzati.
+Thank you for your interest in contributing to the Watch Classifier project! Contributions are welcome and appreciated.
 
-## 🎯 Come Contribuire
+## 🎯 How to Contribute
 
-### 🐛 Segnalare Bug
+### 🐛 Reporting Bugs
 
-Se trovi un bug, per favore:
+If you find a bug, please:
 
-1. **Controlla** se il bug è già stato segnalato nelle [Issues](https://github.com/tuousername/watch-classifier/issues)
-2. **Crea una nuova issue** con:
-   - Titolo descrittivo
-   - Passi per riprodurre il bug
-   - Comportamento atteso vs comportamento attuale
-   - Screenshot (se applicable)
-   - Informazioni sul sistema (OS, Python version, etc.)
+1. **Check** if the bug has already been reported in [Issues](https://github.com/toucdi/watch-classifier/issues)
+2. **Create a new issue** with:
+   - Descriptive title
+   - Steps to reproduce the bug
+   - Expected vs actual behavior
+   - Screenshots (if applicable)
+   - System information (OS, Python version, etc.)
 
-### 💡 Proporre Nuove Funzionalità
+### 💡 Proposing New Features
 
-Per proporre nuove funzionalità:
+To propose new features:
 
-1. **Apri una issue** con label "enhancement"
-2. **Descrivi** la funzionalità in dettaglio
-3. **Spiega** perché sarebbe utile
-4. **Considera** l'impatto sulle prestazioni
+1. **Open an issue** with "enhancement" label
+2. **Describe** the feature in detail
+3. **Explain** why it would be useful
+4. **Consider** performance impact
 
-### 🔧 Contribuire con Codice
+### 🔧 Contributing Code
 
 #### Prerequisites
 
 - Python 3.8+
 - Git
-- Account GitHub
+- GitHub account
 
-#### Setup Locale
+#### Local Setup
 
 ```bash
-# 1. Fork del repository su GitHub
+# 1. Fork the repository on GitHub
 
-# 2. Clona il tuo fork
-git clone https://github.com/tuousername/watch-classifier.git
+# 2. Clone your fork
+git clone https://github.com/yourusername/watch-classifier.git
 cd watch-classifier
 
-# 3. Aggiungi il repository originale come remote
-git remote add upstream https://github.com/originalowner/watch-classifier.git
+# 3. Add the original repository as upstream
+git remote add upstream https://github.com/toucdi/watch-classifier.git
 
-# 4. Crea un virtual environment
+# 4. Create a virtual environment
 python -m venv venv
 source venv/bin/activate  # Linux/Mac
 # or
 venv\Scripts\activate     # Windows
 
-# 5. Installa dipendenze
+# 5. Install dependencies
 pip install -r requirements.txt
 
-# 6. Testa che tutto funzioni
+# 6. Test that everything works
 python demo.py quick
 ```
 

@@ -23,8 +23,8 @@ try:
     from PIL import Image
     import matplotlib.pyplot as plt
 except ImportError as e:
-    print(f"❌ Errore di importazione: {e}")
-    print("🔧 Installa le dipendenze con: pip install -r requirements.txt")
+    print(f"❌ Import error: {e}")
+    print("🔧 Install dependencies with: pip install -r requirements.txt")
     sys.exit(1)
 
 # Configurazione
@@ -46,7 +46,7 @@ class WatchClassifierDemo:
         
     def load_models(self):
         """Carica entrambi i modelli."""
-        print("🔄 Caricamento modelli...")
+        print("🔄 Loading models...")
         
         # Carica modello Keras
         if os.path.exists(MODEL_H5_PATH):
@@ -157,7 +157,7 @@ class WatchClassifierDemo:
             print(f"❌ Nessuna immagine di test trovata in {SAMPLE_IMAGES_DIR}/")
             return
             
-        print(f"📸 Testando: {test_image}")
+        print(f"📸 Testing: {test_image}")
         
         # Preprocessa
         processed_image, success = self.preprocess_image(test_image)
@@ -165,15 +165,15 @@ class WatchClassifierDemo:
             return
             
         # Test con entrambi i modelli
-        print("\n📊 Risultati:")
+        print("\n📊 Results:")
         
         if self.keras_model:
             result, confidence, inf_time = self.classify_with_keras(processed_image)
-            print(f"   🟦 Keras:   {result:<10} | Confidenza: {confidence:.2%} | Tempo: {inf_time*1000:.1f}ms")
+            print(f"   🟦 Keras:   {result:<10} | Confidence: {confidence:.2%} | Time: {inf_time*1000:.1f}ms")
             
         if self.tflite_interpreter:
             result, confidence, inf_time = self.classify_with_tflite(processed_image)
-            print(f"   🟩 TFLite:  {result:<10} | Confidenza: {confidence:.2%} | Tempo: {inf_time*1000:.1f}ms")
+            print(f"   🟩 TFLite:  {result:<10} | Confidence: {confidence:.2%} | Time: {inf_time*1000:.1f}ms")
             
     def run_full_demo(self):
         """Esegue il demo completo con tutte le immagini."""
@@ -313,9 +313,9 @@ def print_banner():
           WATCH CLASSIFIER DEMO
     🕐 ====================================== 🕐
     
-    🎯 Testare il classificatore di orologi
-    ⚡ Confrontare prestazioni Keras vs TFLite
-    📊 Benchmark dettagliati disponibili
+    🎯 Test the watch classifier
+    ⚡ Compare Keras vs TFLite performance
+    📊 Detailed benchmarks available
     """)
 
 def print_usage():
@@ -355,13 +355,13 @@ def main():
         else:  # full demo
             demo.run_full_demo()
             
-        print("\n✅ Demo completato!")
-        print("⭐ Se il progetto ti piace, lascia una stella su GitHub!")
+        print("\n✅ Demo completed!")
+        print("⭐ If you like this project, please leave a star on GitHub!")
         
     except KeyboardInterrupt:
-        print("\n\n🛑 Demo interrotto dall'utente.")
+        print("\n\n🛑 Demo interrupted by user.")
     except Exception as e:
-        print(f"\n❌ Errore durante il demo: {e}")
+        print(f"\n❌ Error during demo: {e}")
         sys.exit(1)
 
 if __name__ == "__main__":

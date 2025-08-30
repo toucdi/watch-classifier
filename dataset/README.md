@@ -1,53 +1,53 @@
-# Dataset per il Watch Classifier
+# Dataset for Watch Classifier
 
-Questa directory contiene il dataset organizzato per l'addestramento e il test del modello.
+This directory contains the organized dataset for training and testing the model.
 
-## Struttura
+## Structure
 
 ```
 dataset/
-├── train/                 # Dati per addestramento (80% del dataset)
-│   ├── watch/            # Immagini contenenti orologi
-│   └── no_watch/         # Immagini senza orologi
-└── test/                  # Dati per test finale (20% del dataset)
-    ├── watch/            # Immagini contenenti orologi
-    └── no_watch/         # Immagini senza orologi
+├── train/                 # Training data (80% of dataset)
+│   ├── watch/            # Images containing watches
+│   └── no_watch/         # Images without watches
+└── test/                  # Test data (20% of dataset)
+    ├── watch/            # Images containing watches
+    └── no_watch/         # Images without watches
 ```
 
-## Come organizzare i dati
+## How to Organize Your Data
 
-1. **Raccogli le immagini**: Trova immagini di orologi e immagini senza orologi
-2. **Dividi il dataset**: ~80% per training, ~20% per test
-3. **Organizza nelle cartelle**:
-   - Metti le immagini con orologi nelle cartelle `watch/`
-   - Metti le immagini senza orologi nelle cartelle `no_watch/`
+1. **Collect images**: Find images of watches and images without watches
+2. **Split the dataset**: ~80% for training, ~20% for testing
+3. **Organize in folders**:
+   - Put watch images in the `watch/` folders
+   - Put non-watch images in the `no_watch/` folders
 
-## Raccomandazioni
+## Recommendations
 
-### Dimensioni del dataset
-- **Minimo**: 200-500 immagini per classe
-- **Raccomandato**: 1000+ immagini per classe
-- **Ideale**: 5000+ immagini per classe
+### Dataset Size
+- **Minimum**: 200-500 images per class
+- **Recommended**: 1000+ images per class
+- **Ideal**: 5000+ images per class
 
-### Qualità delle immagini
-- Risoluzione minima: 224x224 pixel (verranno ridimensionate automaticamente)
-- Varie angolazioni e condizioni di illuminazione
-- Diversi tipi di orologi (analogici, digitali, smartwatch, orologi da parete, ecc.)
-- Per "no_watch": varie categorie di oggetti (non solo accessori)
+### Image Quality
+- Minimum resolution: 224x224 pixels (will be automatically resized)
+- Various angles and lighting conditions
+- Different types of watches (analog, digital, smartwatch, wall clocks, etc.)
+- For "no_watch": various object categories (not just accessories)
 
-### Bilanciamento
-- Cerca di mantenere un numero simile di immagini per entrambe le classi
-- Il sistema di data augmentation aiuterà ad aumentare la varietà
+### Balance
+- Try to maintain similar number of images for both classes
+- Data augmentation system will help increase variety
 
-## Formati supportati
+## Supported Formats
 
 - JPEG (.jpg, .jpeg)
 - PNG (.png)
 - BMP (.bmp)
-- Altri formati supportati da TensorFlow
+- Other formats supported by TensorFlow
 
-## Note
+## Notes
 
-- Durante l'addestramento, il 20% dei dati di training verrà automaticamente usato per validation
-- Le immagini verranno automaticamente normalizzate e ridimensionate
-- Il data augmentation verrà applicato automaticamente ai dati di training
+- During training, 20% of training data will be automatically used for validation
+- Images will be automatically normalized and resized
+- Data augmentation will be automatically applied to training data

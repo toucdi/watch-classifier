@@ -1,25 +1,25 @@
-# Immagini di Esempio
+# Sample Images
 
-Questa directory contiene immagini di esempio per testare il classificatore.
+This directory contains sample images for testing the classifier.
 
-## Come usare
+## How to Use
 
-1. Aggiungi alcune immagini di test in questa directory
-2. Esegui il classificatore su una di esse:
+1. Add some test images to this directory
+2. Run the classifier on one of them:
 
 ```bash
 python classify_image.py sample_images/your_image.jpg
 ```
 
-## Tipi di immagini suggerite
+## Suggested Image Types
 
-- **Immagini con orologi**: foto di orologi da polso, orologi da parete, smartwatch, ecc.
-- **Immagini senza orologi**: foto di altre categorie di oggetti per testare la capacità discriminativa del modello
+- **Images with watches**: photos of wristwatches, wall clocks, smartwatches, etc.
+- **Images without watches**: photos of other object categories to test the model's discriminative capability
 
-## Formati supportati
+## Supported Formats
 
-Il classificatore supporta i seguenti formati di immagine:
+The classifier supports the following image formats:
 - JPEG (.jpg, .jpeg)
 - PNG (.png)
 - BMP (.bmp)
-- Altri formati supportati da PIL/Pillow
+- Other formats supported by PIL/Pillow

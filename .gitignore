@@ -129,8 +129,11 @@ dataset/test/
 logs/
 *.log
 
-# Large model files - will be tracked with Git LFS or provided via releases
-# model/*.h5
+# Large model files - exclude from git, provide via releases or instructions
+model/*.h5
+
+# Keep smaller optimized models
+!model/*.tflite
 
 # Temporary training files
 model/temp_*

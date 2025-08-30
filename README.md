@@ -39,12 +39,14 @@ pip install -r requirements.txt
 ### 2. Instant Testing (with pre-trained model)
 
 ```bash
-# Test with optimized TensorFlow Lite model
+# Test with optimized TensorFlow Lite model (included)
 python classify_image.py sample_images/test_watch.jpg
 
 # Multiple image test
 python classify_image.py sample_images/*.jpg
 ```
+
+> **Note**: The repository includes the optimized TensorFlow Lite model (18.5MB). For the full Keras model (232MB), run the training script or download from [Releases](https://github.com/toucdi/watch-classifier/releases).
 
 ### 3. Custom Training
 
@@ -70,8 +72,8 @@ watch-classifier/
 ├── 🐍 classify_image.py            # Classification script
 │
 ├── 📁 model/                       # Trained models
-│   ├── 🤖 watch_classifier.h5      # Keras model (232MB)
-│   └── 📱 watch_classifier.tflite  # TFLite model (18.5MB)
+│   ├── 📱 watch_classifier.tflite  # TFLite model (18.5MB) - included
+│   └── 🤖 watch_classifier.h5      # Keras model (232MB) - generate via training
 │
 ├── 📁 dataset/                     # Training dataset
 │   ├── 📁 train/

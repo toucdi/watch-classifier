@@ -39,13 +39,13 @@ git commit -m "feat: add trained models with Git LFS"
 ### 2. Collega Repository Locale
 
 ```bash
-# Aggiungi remote origin
-git remote add origin https://github.com/TUOUSERNAME/watch-classifier.git
+# Add remote origin
+git remote add origin https://github.com/toucdi/watch-classifier.git
 
-# Verifica remote
+# Verify remote
 git remote -v
 
-# Push iniziale
+# Initial push
 git push -u origin main
 ```
 
